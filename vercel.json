@@ -1,0 +1,23 @@
+{
+  "rewrites": [
+    {
+      "source": "/skogsti.jpg",
+      "destination": "https://images.unsplash.com/photo-1739361133037-77be66a4ea6a?fm=jpg&w=1920&q=80&fit=max"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/skogsti.jpg",
+      "headers": [
+        {
+          "key": "x-vercel-enable-rewrite-caching",
+          "value": "1"
+        },
+        {
+          "key": "CDN-Cache-Control",
+          "value": "max-age=86400"
+        }
+      ]
+    }
+  ]
+}
