@@ -427,7 +427,7 @@ transition:transform .15s,background .15s;
 outline:3px solid var(--rose-dark);outline-offset:4px;
 }
 @media(max-width:650px){
-.fab{bottom:20px;right:16px;font-size:14px;padding:14px 20px;}
+.fab{display:none;}
 }
 
 .welcome{
@@ -467,7 +467,7 @@ display:grid;grid-template-columns:1fr;gap:36px;
 .footer-col h4{
 font-size:12px;font-weight:900;
 letter-spacing:1.8px;text-transform:uppercase;
-color:rgba(255,245,236,.42);
+color:rgba(255,245,236,.72);
 margin:0 0 14px;
 }
 
@@ -607,7 +607,6 @@ input:focus-visible,textarea:focus-visible,.submit-button:focus-visible,.nav-lin
 .card,.panel-content{padding:22px 18px;margin-bottom:18px;}
 .panel-content{margin-bottom:0;}
 .step{padding:4px 0;}
-.fab{bottom:14px;right:12px;}
 .welcome{font-size:38px;}
 }
 .icon-strip .icon{color:var(--green-dark);line-height:1;}
@@ -790,8 +789,8 @@ input:focus-visible,textarea:focus-visible,.submit-button:focus-visible,.nav-lin
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_template" value="table">
 
-      <label for="kontakt">E-post / telefon (valgfritt)</label>
-      <input type="text" id="kontakt" name="kontakt">
+      <label for="kontakt-svar">E-post / telefon (valgfritt)</label>
+      <input type="text" id="kontakt-svar" name="kontakt">
 
       <label for="melding">Melding</label>
       <textarea id="melding" name="melding"></textarea>
