@@ -127,7 +127,7 @@ letter-spacing:.8px;text-transform:uppercase;
 .nav-links a{color:var(--brown);}
 
 .nav-btn{
-background:var(--green);
+background:var(--green-dark);
 color:#fff!important;
 padding:15px 24px;border-radius:14px;
 box-shadow:0 12px 26px rgba(38,55,31,.22);
@@ -204,14 +204,14 @@ font-size:16px;font-weight:900;letter-spacing:.4px;
 }
 
 .btn-primary{
-background:var(--green);
+background:var(--green-dark);
 color:white;
 box-shadow:0 14px 28px rgba(38,55,31,.26);
 transition:background .15s,transform .15s;
 }
 
 .btn-primary:hover{
-background:var(--green-dark);
+background:var(--green);
 transform:translateY(-2px);
 }
 
@@ -282,8 +282,9 @@ margin:0 0 18px;color:var(--green-dark);
 
 .big-btn{
 display:inline-flex;
+align-items:center;justify-content:center;
 margin-top:16px;
-background:var(--green);
+background:var(--green-dark);
 color:white;
 padding:15px 24px;border-radius:14px;
 font-weight:900;border:none;cursor:pointer;
@@ -291,7 +292,7 @@ transition:background .15s,transform .15s;
 }
 
 .big-btn:hover{
-background:var(--green-dark);
+background:var(--green);
 transform:translateY(-2px);
 }
 
@@ -379,6 +380,12 @@ display:block;font-size:18px;font-weight:900;
 color:var(--green-dark);margin-bottom:6px;
 }
 
+.themes-section{
+max-width:1380px;
+margin:auto;
+padding:32px 5% 6px;
+}
+
 .theme-day{
 display:block;font-size:18px;font-weight:900;
 color:var(--green-dark);
@@ -407,14 +414,18 @@ transition:background .15s;
 
 .fab{
 position:fixed;bottom:28px;right:28px;z-index:100;
-background:var(--green);color:#fff;
+background:var(--green-dark);color:#fff;
 padding:16px 26px;border-radius:50px;
 font-weight:900;font-size:15px;
 box-shadow:0 8px 32px rgba(38,55,31,.38);
 display:flex;align-items:center;gap:8px;
 transition:transform .15s,background .15s;
 }
-.fab:hover{background:var(--green-dark);transform:translateY(-2px);}
+.fab:hover,.nav-btn:hover{background:var(--green);}
+.fab:hover{transform:translateY(-2px);}
+.nav-btn:focus-visible,.btn-primary:focus-visible,.big-btn:focus-visible,.fab:focus-visible{
+outline:3px solid var(--rose-dark);outline-offset:4px;
+}
 @media(max-width:650px){
 .fab{bottom:20px;right:16px;font-size:14px;padding:14px 20px;}
 }
@@ -502,7 +513,7 @@ background:rgba(255,250,244,.75);
 padding:10px 8px;border-radius:12px;
 text-align:center;white-space:nowrap;
 }
-.nav-btn{grid-column:1 / -1;background:var(--green)!important;color:#fff!important;}
+.nav-btn{grid-column:1 / -1;background:var(--green-dark)!important;color:#fff!important;padding:14px 8px!important;}
 .hero{padding:70px 22px;}
 .hero h1{font-size:42px;}
 .script{font-size:36px;}
@@ -511,6 +522,7 @@ text-align:center;white-space:nowrap;
 .hero-buttons .btn{width:100%;min-width:0;}
 .icon-strip{grid-template-columns:1fr;}
 .main{padding:30px 5% 60px;}
+.themes-section{padding:24px 5% 4px;}
 .card,.panel-content{padding:26px 20px;margin-bottom:20px;}
 .card{margin-bottom:20px;}
 h2{font-size:30px;}
@@ -525,7 +537,7 @@ h2{font-size:30px;}
 
 <body id="top">
 
-<a href="https://us06web.zoom.us/j/87199511754?pwd=ozfkQSOBWCefSic55mXji63n5DGZby.1" target="_blank" rel="noopener noreferrer" class="fab">❤️ DIGITALT MØTE</a>
+<a href="https://us06web.zoom.us/j/87199511754?pwd=ozfkQSOBWCefSic55mXji63n5DGZby.1" target="_blank" rel="noopener noreferrer" class="fab">Bli med på møtet</a>
 
 <nav class="nav">
   <div class="brand">
@@ -541,7 +553,7 @@ h2{font-size:30px;}
     <a href="#kontakt">Kontakt</a>
     <a href="https://us06web.zoom.us/j/87199511754?pwd=ozfkQSOBWCefSic55mXji63n5DGZby.1"
        target="_blank" rel="noopener noreferrer"
-       class="nav-btn">Digitalt møte ❤️</a>
+       class="nav-btn">Bli med på møtet</a>
   </div>
 </nav>
 
@@ -562,7 +574,21 @@ h2{font-size:30px;}
     <div class="hero-buttons">
       <a href="https://us06web.zoom.us/j/87199511754?pwd=ozfkQSOBWCefSic55mXji63n5DGZby.1"
          target="_blank" rel="noopener noreferrer"
-         class="btn btn-primary">DIGITALT MØTE ❤️</a>
+         class="btn btn-primary">Bli med på møtet</a>
+    </div>
+  </div>
+</section>
+
+<section class="themes-section" aria-labelledby="tema-heading">
+  <div class="card" id="temaer">
+    <h2 id="tema-heading">🗓️ Ukas temaer</h2>
+    <div class="theme-list">
+      <div class="theme-item">
+        <span class="theme-day">Torsdag – Hva synes du er triggende med adventstiden?</span>
+      </div>
+      <div class="theme-item">
+        <span class="theme-day">Søndag – Hvordan kan du legge til rette for en god uke?</span>
+      </div>
     </div>
   </div>
 </section>
@@ -594,39 +620,31 @@ h2{font-size:30px;}
 
   <div class="card">
     <h2>✨ Så enkelt er det</h2>
-    <p>Det tar under ett minutt å komme seg inn.</p>
 
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
         <div class="step-content">
-          <strong>Klikk på lenken</strong>
-          <p>Du trykker på knappen til møtet.</p>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">2</div>
-        <div class="step-content">
-          <strong>Bli med på Zoom</strong>
+          <strong>Trykk på «Bli med på møtet»</strong>
           <p>Zoom åpner seg direkte. Du trenger ikke registrere deg hos oss.</p>
         </div>
       </div>
       <div class="step">
-        <div class="step-num">3</div>
+        <div class="step-num">2</div>
         <div class="step-content">
           <strong>Kamera er på for trygghet</strong>
           <p>Det handler om å se hvem vi er sammen med.</p>
         </div>
       </div>
       <div class="step">
-        <div class="step-num">4</div>
+        <div class="step-num">3</div>
         <div class="step-content">
           <strong>Du trenger ikke si noe</strong>
           <p>Du kan sitte stille og bare lytte.</p>
         </div>
       </div>
       <div class="step">
-        <div class="step-num">5</div>
+        <div class="step-num">4</div>
         <div class="step-content">
           <strong>Møtet varer én time</strong>
           <p>Du kan være der hele møtet, eller bare komme inn og kjenne etter.</p>
@@ -668,22 +686,9 @@ h2{font-size:30px;}
         <h2>Digitale møter</h2>
         <p><strong>Torsdag</strong> kl. 20:00 &nbsp;·&nbsp; <strong>Søndag</strong> kl. 20:00</p>
         <p>Samme sted. Et sted du kan komme tilbake til.</p>
-        <p>Du trenger ikke si noe. Det holder å være der.</p>
         <a href="https://us06web.zoom.us/j/87199511754?pwd=ozfkQSOBWCefSic55mXji63n5DGZby.1"
            target="_blank" rel="noopener noreferrer"
-           class="big-btn">DIGITALT MØTE ❤️</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="card" id="temaer">
-    <h2>🗓️ Ukas temaer</h2>
-    <div class="theme-list">
-      <div class="theme-item">
-        <span class="theme-day">Torsdag – Hva synes du er triggende med adventstiden?</span>
-      </div>
-      <div class="theme-item">
-        <span class="theme-day">Søndag – Hvordan kan du legge til rette for en god uke?</span>
+           class="big-btn">Bli med på møtet</a>
       </div>
     </div>
   </div>
